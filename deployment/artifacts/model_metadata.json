@@ -1,0 +1,86 @@
+{
+  "project_name": "Ford Used Car Price Predictor",
+  "currency": "GBP",
+  "features": [
+    "model",
+    "year",
+    "transmission",
+    "mileage",
+    "fuelType",
+    "tax",
+    "mpg",
+    "engineSize"
+  ],
+  "models": [
+    "B-MAX",
+    "C-MAX",
+    "EcoSport",
+    "Edge",
+    "Fiesta",
+    "Focus",
+    "Galaxy",
+    "Grand C-MAX",
+    "Grand Tourneo Connect",
+    "KA",
+    "Ka+",
+    "Kuga",
+    "Mondeo",
+    "Mustang",
+    "Other",
+    "Puma",
+    "S-MAX",
+    "Tourneo Connect",
+    "Tourneo Custom"
+  ],
+  "transmissions": [
+    "Automatic",
+    "Manual",
+    "Semi-Auto"
+  ],
+  "fuel_types": [
+    "Diesel",
+    "Hybrid",
+    "Other",
+    "Petrol"
+  ],
+  "ranges": {
+    "year": [
+      1996,
+      2020
+    ],
+    "mileage": [
+      2,
+      177644
+    ],
+    "tax": [
+      0,
+      580
+    ],
+    "mpg": [
+      20.8,
+      201.8
+    ],
+    "engineSize": [
+      1.0,
+      5.0
+    ]
+  },
+  "holdout_metrics": {
+    "r2": 0.8539499390521907,
+    "mae": 1355.2987782482792,
+    "rmse": 1810.8232863867984,
+    "train_rows": 14244,
+    "test_rows": 3561
+  },
+  "cleaned_rows": 17805,
+  "cleaning_notes": [
+    "Removed duplicate rows.",
+    "Replaced engineSize zero values using the mode for matching model and fuelType groups; rows still missing after mapping were dropped.",
+    "Removed rows where mileage equals 1.",
+    "Removed rows with year greater than 2021.",
+    "Trimmed whitespace from model names.",
+    "Grouped model categories with fewer than 20 records into Other.",
+    "Grouped Electric fuelType into Other.",
+    "Dropped remaining missing rows."
+  ]
+}
