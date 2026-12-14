@@ -6,7 +6,7 @@ An end-to-end Machine Learning project that explores Ford used-car data, prepare
 
 After deployment, add your Streamlit Community Cloud URL here:
 
-**Live App:** `https://YOUR-APP-NAME.streamlit.app`
+**Live App:** `https://ford-price-studio.streamlit.app/`
 
 ## Project Overview
 
